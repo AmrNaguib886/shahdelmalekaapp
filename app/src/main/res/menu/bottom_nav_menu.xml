@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="الرئيسية" />
+    <item
+        android:id="@+id/nav_menu"
+        android:icon="@drawable/ic_menu"
+        android:title="القائمة" />
+    <item
+        android:id="@+id/nav_branches"
+        android:icon="@drawable/ic_branches"
+        android:title="الفروع" />
+    <item
+        android:id="@+id/nav_promotions"
+        android:icon="@drawable/ic_promotions"
+        android:title="العروض" />
+    <item
+        android:id="@+id/nav_hotline"
+        android:icon="@drawable/ic_phone"
+        android:title="الخط الساخن" />
+</menu>

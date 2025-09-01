@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1"
+    android:layoutDirection="rtl">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#4A2F1A"
+        app:title="خيارات المستخدم"
+        app:titleTextColor="#FFF8E1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Options List -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <Button
+                android:id="@+id/redeemed_points_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="نقاطي"
+                android:padding="12dp"
+                android:backgroundTint="#4A2F1A"
+                android:textColor="#FFF8E1"
+                android:elevation="4dp"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/rewards_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="الجوائز"
+                android:padding="12dp"
+                android:backgroundTint="#4A2F1A"
+                android:textColor="#FFF8E1"
+                android:elevation="4dp"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/call_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="اطلب الفرع"
+                android:padding="12dp"
+                android:backgroundTint="#4A2F1A"
+                android:textColor="#FFF8E1"
+                android:elevation="4dp"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/directions_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="الإتجاهات"
+                android:padding="12dp"
+                android:backgroundTint="#4A2F1A"
+                android:textColor="#FFF8E1"
+                android:elevation="4dp"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/select_branch_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="اختر الفرع"
+                android:padding="12dp"
+                android:backgroundTint="#4A2F1A"
+                android:textColor="#FFF8E1"
+                android:elevation="4dp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

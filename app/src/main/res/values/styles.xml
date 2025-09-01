@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize your theme -->
+        <item name="colorPrimary">#4A2F1A</item>
+        <item name="colorPrimaryVariant">#2A1B0F</item>
+        <item name="colorOnPrimary">#FFF8E1</item>
+        <item name="colorSecondary">#8A552F</item>
+        <item name="colorSecondaryVariant">#5C3A20</item>
+        <item name="colorOnSecondary">#FFF8E1</item>
+        <item name="android:background">#FFF8E1</item>
+        <item name="android:textColorPrimary">#4A2F1A</item>
+        <item name="android:textColorSecondary">#8A552F</item>
+    </style>
+</resources>

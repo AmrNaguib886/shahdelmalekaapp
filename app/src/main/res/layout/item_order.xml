@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="#FFFFFF"
+    android:layout_margin="8dp">
+
+    <!-- Order ID -->
+    <TextView
+        android:id="@+id/order_id_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Order #123456"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#4A2F1A"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Order Date -->
+    <TextView
+        android:id="@+id/order_date_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date: 10 May 2025, 12:00"
+        android:textSize="14sp"
+        android:textColor="#4A2F1A"
+        app:layout_constraintTop_toBottomOf="@id/order_id_text"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <!-- Order Items -->
+    <TextView
+        android:id="@+id/order_items_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Item 1 (x2) - EGP 20.0\nItem 2 (x1) - EGP 15.0"
+        android:textSize="14sp"
+        android:textColor="#4A2F1A"
+        app:layout_constraintTop_toBottomOf="@id/order_date_text"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp" />
+
+    <!-- Total Price -->
+    <TextView
+        android:id="@+id/order_total_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total: EGP 35.0"
+        android:textSize="14sp"
+        android:textColor="#4A2F1A"
+        app:layout_constraintTop_toBottomOf="@id/order_items_text"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="8dp" />
+
+    <!-- Branch Name -->
+    <TextView
+        android:id="@+id/order_branch_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Branch: Moharam Bek"
+        android:textSize="14sp"
+        android:textColor="#4A2F1A"
+        app:layout_constraintTop_toBottomOf="@id/order_total_text"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="4dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

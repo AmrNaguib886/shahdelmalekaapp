@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:title="الرئيسية" />
+    <item
+        android:id="@+id/nav_orders"
+        android:title="طلباتي" />
+    <item
+        android:id="@+id/nav_cart"
+        android:title="السلة" />
+    <item
+        android:id="@+id/nav_locations"
+        android:title="الأماكن" />
+    <item
+        android:id="@+id/nav_profile"
+        android:title="حسابي" />
+    <item
+        android:id="@+id/nav_about"
+        android:title="عن شهد الملكة" />
+    <item
+        android:id="@+id/nav_sign_in"
+        android:title="تسجيل الدخول" />
+</menu>
